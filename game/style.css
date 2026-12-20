@@ -1,0 +1,30 @@
+/* Ember Coast Courier: full-window stage, canvas letterboxed by script. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #10131f;
+  overflow: hidden;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 90% at 50% 0%, #2a3350 0%, #141827 55%, #0b0e18 100%);
+}
+#sky {
+  display: block;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 214, 150, 0.18);
+  border-radius: 6px;
+  cursor: crosshair;
+  touch-action: none;
+}
+#vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(90% 90% at 50% 45%, transparent 62%, rgba(5, 6, 12, 0.45) 100%);
+}
